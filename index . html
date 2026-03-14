@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume - Siddhesh Pradip Kharat</title>
+
+<style>
+
+/* Page Background */
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right,#4facfe,#00f2fe);
+}
+
+/* Resume Container */
+.container{
+    width:80%;
+    max-width:900px;
+    margin:40px auto;
+    background:#ffffff;
+    padding:30px;
+    border-radius:10px;
+    border:3px solid #0a66c2;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Header */
+.header{
+    text-align:center;
+    border-bottom:3px solid #0a66c2;
+    padding-bottom:15px;
+}
+
+/* Name text effect */
+.header h1{
+    margin:0;
+    color:#0a66c2;
+    font-size:36px;
+    text-shadow:2px 2px 4px gray;
+}
+
+/* Contact info */
+.contact{
+    margin-top:10px;
+    color:#444;
+    font-size:16px;
+}
+
+/* Section title style */
+.section-title{
+    margin-top:25px;
+    font-size:22px;
+    color:#0a66c2;
+    border-left:6px solid #0a66c2;
+    padding-left:10px;
+    text-transform:uppercase;
+}
+
+/* Paragraph style */
+p{
+    font-size:16px;
+    line-height:1.6;
+    color:#333;
+}
+
+/* Education box */
+.education{
+    background:#f4f8ff;
+    padding:15px;
+    border:2px dashed #0a66c2;
+    border-radius:8px;
+}
+
+/* Footer */
+.footer{
+    text-align:center;
+    margin-top:25px;
+    font-size:14px;
+    color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1>Siddhesh Pradip Kharat</h1>
+
+<div class="contact">
+<p><b>Phone:</b> 8850168992</p>
+<p><b>Email:</b> siddheshkharat2006@gmail.com</p>
+</div>
+
+</div>
+
+<h2 class="section-title">Profile</h2>
+<p>
+Motivated student interested in web development and technology.
+Looking forward to learning new programming skills and building
+creative web applications.
+</p>
+
+<h2 class="section-title">Education</h2>
+
+<div class="education">
+<p><b>College Name:</b> Government Polytechnic Mumbai</p>
+<p><b>Percentage:</b> 72%</p>
+</div>
+
+<h2 class="section-title">Skills</h2>
+<p>HTML, CSS, Basic Programming, Web Design</p>
+
+<h2 class="section-title">Contact Details</h2>
+<p>Phone: 8850168992</p>
+<p>Email: siddheshkharat2006@gmail.com</p>
+
+<div class="footer">
+<p>© 2026 Resume - Siddhesh Pradip Kharat</p>
+</div>
+
+</div>
+
+</body>
+</html>
